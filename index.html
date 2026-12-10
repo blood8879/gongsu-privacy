@@ -122,7 +122,7 @@
   <header>
     <div class="eyebrow">공수장부</div>
     <h1>개인정보처리방침</h1>
-    <div class="updated">최종 수정일 2026년 12월 5일</div>
+    <div class="updated">최종 수정일 2026년 12월 6일 · 시행일 2026년 12월 6일</div>
   </header>
 
   <div class="summary">
@@ -131,8 +131,8 @@
       <div class="fact">
         <span class="fact-dot"></span>
         <div class="fact-body">
-          <div class="fact-title">개발자는 여러분의 기록을 수집하지 않습니다</div>
-          <div class="fact-note">회원가입도 개발자 서버도 없습니다. 개발자는 근무 기록·이름·금액·메모를 볼 수 없습니다.</div>
+          <div class="fact-title">개발자는 기록을 볼 수 없습니다</div>
+          <div class="fact-note">회원가입도 개발자 서버도 없습니다. 근무 기록·금액·현장·메모·사진은 개발자에게 전송되지 않습니다.</div>
         </div>
       </div>
       <div class="fact">
@@ -152,15 +152,15 @@
       <div class="fact">
         <span class="fact-dot blue"></span>
         <div class="fact-body">
-          <div class="fact-title">사용 통계·오류 보고는 끌 수 있습니다</div>
-          <div class="fact-note">앱을 고치기 위해 어떤 화면·기능을 쓰는지와 앱 오류를 Google Firebase로 받습니다(버전 1.27.1부터). 기록 내용은 포함하지 않으며, 설정 › 「사용 통계·오류 보고 보내기」에서 끌 수 있습니다.</div>
+          <div class="fact-title">광고 ID는 Google이 수집합니다</div>
+          <div class="fact-note">앱 실행 시 전면광고와 하단 배너를 위해 Google AdMob이 광고 식별자를 이용합니다.</div>
         </div>
       </div>
       <div class="fact">
         <span class="fact-dot blue"></span>
         <div class="fact-body">
-          <div class="fact-title">광고 ID는 Google이 수집합니다</div>
-          <div class="fact-note">앱 실행 시 전면광고와 하단 배너를 위해 Google AdMob이 광고 식별자를 이용합니다.</div>
+          <div class="fact-title">사용 통계·오류 보고 (기본으로 켜져 있고, 설정에서 끌 수 있음)</div>
+          <div class="fact-note">앱을 고치기 위해 어떤 기능을 썼는지와 앱 오류를 Google Firebase로 보냅니다. 기록 내용·금액·광고 ID는 보내지 않습니다.</div>
         </div>
       </div>
     </div>
@@ -168,9 +168,30 @@
 
   <main>
     <section>
-      <h2 class="clause"><span class="num">01</span>개발자가 수집하는 정보 — 기록 내용은 없음</h2>
+      <h2 class="clause"><span class="num">01</span>개발자가 받는 정보</h2>
       <p>공수장부는 <strong>회원가입이 없고 개발자 서버를 운영하지 않습니다.</strong> 이용자가 입력한 근무 기록, 현장 정보, 급여·세금 설정, 메모, 사진은 이용자의 기기(와 이용자가 연결한 경우 이용자 본인의 Google Drive)에만 저장되며 <strong>개발자에게 전송되지 않습니다.</strong> 개발자는 이용자의 기록을 열람할 수 없습니다.</p>
-      <p>다만 앱 개선을 위해 아래 4항의 <strong>사용 통계와 오류 보고</strong>(기록 내용이 아닌, 앱을 어떻게 쓰는지와 앱 오류에 대한 정보)를 받으며, 이용자는 언제든 끌 수 있습니다.</p>
+      <p>개발자가 받는 것은 아래 5항의 <strong>사용 통계와 오류 보고</strong>뿐입니다. 이름·전화번호·이메일은 들어 있지 않습니다. 다만 앱 설치마다 만들어지는 식별자(앱 인스턴스 ID 등)가 함께 전송됩니다. 설정에서 끌 수 있습니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>목적</th><th>항목</th><th>보유 기간</th><th>근거</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>앱 오류 찾기·고치기, 기능 개선</td>
+              <td>5항의 사용 통계·오류 보고, 설치 식별자, 기기 정보</td>
+              <td>사용 통계 14개월(마지막 사용 기준), 오류 보고 90일</td>
+              <td>개발자의 정당한 이익(개인정보 보호법 제15조 제1항 제6호) — 설정에서 거부 가능</td>
+            </tr>
+            <tr>
+              <td>광고 게재(Google이 직접 수집)</td>
+              <td>광고 ID, 기기 정보</td>
+              <td>Google 정책에 따름</td>
+              <td>4항</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section>
@@ -216,22 +237,8 @@
     </section>
 
     <section>
-      <h2 class="clause"><span class="num">04</span>사용 통계·오류 보고 (Google Firebase)</h2>
-      <p>버전 1.27.1부터, 어떤 화면과 기능이 쓰이는지와 앱이 어디서 오류를 내는지 알고 앱을 고치기 위해 Google Analytics for Firebase(사용 통계)와 Firebase Crashlytics(오류 보고)를 씁니다. 회원가입이 없으므로 이 정보로 이용자 개인을 알아볼 수 없습니다. 새로 설치한 경우 첫 화면 안내를 마치기 전에는 보내지 않습니다.</p>
-      <ul>
-        <li><strong>사용 통계로 받는 정보</strong>: 앱 사용 기록(첫 화면 안내 완료, 공수 기록 저장 여부, 달력 보기, 결제 안내 표시, 결제 시작·완료·취소·실패 여부, 광고 표시 여부), 유료 기능 보유 여부, 앱 인스턴스 ID, 앱 버전·기기 모델·운영체제·언어·대략적인 지역(국가·도시 수준)</li>
-        <li><strong>오류 보고로 받는 정보</strong>: 앱이 멈추거나 오류가 났을 때의 오류 종류·오류 코드·오류가 난 코드 위치(스택), 앱 버전·기기 모델·운영체제, 오류 보고용 설치 식별자. 오류 글의 본문(입력한 내용이 섞일 수 있는 부분)은 보내지 않습니다.</li>
-        <li><strong>받지 않는 정보</strong>: 근무 기록, 현장·작업자 이름, 일당·금액, 메모, 사진, 전화번호, 이메일, 정확한 위치, Google 계정, <strong>광고 ID</strong>(사용 통계·오류 보고에는 쓰지 않습니다)</li>
-        <li><strong>목적</strong>: 앱 이용 분석, 오류 수정, 기능 개선 (광고·마케팅 목적으로 쓰지 않습니다)</li>
-        <li><strong>처리자</strong>: Google LLC — <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
-        <li><strong>보관 기간</strong>: 사용 통계는 Google Analytics 데이터 보관 기간 설정에 따라 최대 14개월, 오류 보고는 90일 뒤 자동 삭제</li>
-        <li><strong>끄는 방법</strong>: 앱의 설정 › 「사용 통계·오류 보고 보내기」를 끄면 그때부터 아무것도 보내지 않고, 기기에 남아 있던 안 보낸 오류 보고도 지웁니다. 앱을 삭제하면 앱 인스턴스 ID도 함께 사라집니다.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2 class="clause"><span class="num">05</span>광고 (Google AdMob)</h2>
-      <p>앱은 무료로 제공되며 앱을 실행할 때 전면광고를, 화면 하단에 배너 광고를 표시합니다(평생권 이용자에게는 표시하지 않습니다). 광고는 Google AdMob이 제공하며, 이 과정에서 <strong>Google이 광고 식별자(광고 ID)를 수집·이용</strong>할 수 있습니다.</p>
+      <h2 class="clause"><span class="num">04</span>광고 (Google AdMob)</h2>
+      <p>앱은 무료로 제공되며 앱을 실행할 때 전면광고를, 화면 하단에 배너 광고를 표시합니다(평생권 이용자에게는 표시하지 않습니다). 광고는 Google AdMob이 제공하며, 이 과정에서 <strong>Google이 광고 식별자(광고 ID)를 직접 수집·이용</strong>할 수 있습니다. Google은 이 정보를 자기 목적에도 쓰므로 개발자가 맡기는 일(8항)이 아니라 Google이 직접 수집하는 것입니다.</p>
       <ul>
         <li>수집 주체: Google LLC (개발자가 아닙니다)</li>
         <li>목적: 광고 게재 및 측정</li>
@@ -242,6 +249,50 @@
     </section>
 
     <section>
+      <h2 class="clause"><span class="num">05</span>사용 통계·오류 보고 (Google Firebase)</h2>
+      <p>앱을 고치고 개선하기 위해 Google Firebase의 <strong>Google Analytics</strong>(사용 통계)와 <strong>Crashlytics</strong>(오류 보고)를 씁니다. 앱의 <strong>설정 › 사용 통계·오류 보고 보내기</strong>를 끄면 사용 통계는 바로, 오류 보고는 다음 실행부터 보내지 않습니다. 처음 설치하면 이 설정은 켜져 있습니다(처음 설치 후에는 시작 안내를 마친 뒤부터 보냅니다). 끈 동안 기기에 쌓인 오류 보고는 다시 켜도 보내지 않고 지웁니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>항목</th><th>내용</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>사용 통계</td>
+              <td>앱 사용 이벤트(첫 실행·시작 안내 완료, 공수 기록 저장, 달력 보기, 결제 안내 보기, 구매 시작·완료·취소·실패와 그 이유, 광고 표시), 광고 제거 평생권 보유 여부, 구매한 상품과 Play가 표시한 가격·통화, 앱 실행 횟수·사용 시간 등 Google Analytics가 자동으로 모으는 사용 정보</td>
+            </tr>
+            <tr>
+              <td>오류 보고</td>
+              <td>앱이 멈추거나 오류가 났을 때의 오류 종류·오류 코드와 위치(스택 트레이스), 그때의 앱 상태(앱이 켜져 있던 시간 등). 기록 내용(현장 이름·금액 등)이 섞일 수 있는 오류 글 본문은 보내지 않습니다.</td>
+            </tr>
+            <tr>
+              <td>함께 전송되는 기기 정보</td>
+              <td>설치 식별자(앱 인스턴스 ID, Firebase 설치 ID, 오류 보고용 설치 ID — 앱을 지우면 새로 만들어짐), 기기 모델, Android 버전, 앱 버전, 언어 설정, 대략적 지역(국가·도시 수준 — Google Analytics가 일부를 가린 IP 주소로 추정합니다)</td>
+            </tr>
+            <tr>
+              <td>보내지 않는 것</td>
+              <td>근무 기록·금액·현장 이름·메모·사진, 이름·전화번호·이메일, <strong>광고 ID</strong>. 사용 통계는 광고 개인화·광고 신호에 쓰지 않도록 설정되어 있습니다.</td>
+            </tr>
+            <tr>
+              <td>목적</td>
+              <td>앱 오류 찾기·고치기, 많이 쓰는 기능과 불편한 단계 파악, 결제·광고 동작 확인</td>
+            </tr>
+            <tr>
+              <td>보관 기간</td>
+              <td>사용 통계: 마지막으로 앱을 쓴 날부터 14개월이 지나면 자동 삭제(개인 단위 자료 기준, 이용자를 알 수 없는 합계 통계는 남을 수 있음) / 오류 보고: 90일 뒤 삭제 시작</td>
+            </tr>
+            <tr>
+              <td>처리 주체</td>
+              <td>Google LLC (Firebase, 개발자가 처리를 맡긴 수탁자 — 8항). 데이터는 Google의 서버(미국 등 국외)에 저장됩니다 — 9항 참고</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>사용 통계·오류 보고는 앱 품질 개선을 위한 개발자의 정당한 이익(법 제15조 제1항 제6호)에 따라 처리하며, 언제든 설정에서 거부할 수 있습니다.</p>
+      <p>Firebase의 개인정보 처리: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a> · 디버그(개발용) 빌드는 설정과 상관없이 보내지 않습니다.</p>
+    </section>
+
+    <section>
       <h2 class="clause"><span class="num">06</span>결제</h2>
       <p>평생권·증거팩 등 앱 내 구매는 Google Play 결제로 처리됩니다. 결제 정보는 Google이 처리하며 개발자는 카드 정보 등 결제 수단에 접근하지 않습니다.</p>
     </section>
@@ -249,8 +300,8 @@
     <section>
       <h2 class="clause"><span class="num">07</span>앱이 요청하는 권한</h2>
       <ul>
-        <li><strong>인터넷 / 네트워크 상태</strong> — 광고를 불러오고, 위 4항의 사용 통계·오류 보고를 보내고(끌 수 있음), 이용자가 켠 경우 Google Drive에 백업하기 위해 사용합니다. 인터넷이 없어도 기록·계산 등 앱의 기능은 정상 동작합니다.</li>
-        <li><strong>광고 ID</strong> — 위 5항의 광고 게재 목적.</li>
+        <li><strong>인터넷 / 네트워크 상태</strong> — 광고를 불러오고, 사용 통계·오류 보고를 보내고(5항, 끌 수 있음), 이용자가 켠 경우 Google Drive에 백업하기 위해 사용합니다. 인터넷이 없어도 기록·계산 등 앱의 기능은 정상 동작합니다.</li>
+        <li><strong>광고 ID</strong> — 위 4항의 광고 게재 목적.</li>
         <li><strong>알림</strong>(선택) — 이용자가 켠 경우 주간·월간 요약과 매일 기록 알림을 보내기 위해 사용합니다. 알림 내용은 기기 안에서 만들어지며 외부로 전송되지 않습니다.</li>
         <li><strong>Google 계정 로그인</strong>(선택) — 위 3항의 Drive 백업을 켤 때만.</li>
       </ul>
@@ -258,37 +309,98 @@
     </section>
 
     <section>
-      <h2 class="clause"><span class="num">08</span>제3자 제공 및 국외 이전</h2>
-      <p>개발자는 이용자 정보를 제3자에게 판매하거나 제공하지 않습니다. 광고 식별자는 Google의 정책에 따라 처리되며, Drive 백업은 이용자 본인의 Google 계정에 저장됩니다.</p>
-      <p>4항의 사용 통계와 오류 보고는 처리를 맡긴 Google LLC의 서버(미국 등 국외)로 전송됩니다.</p>
-      <ul>
-        <li>이전받는 자: Google LLC (privacy.google.com)</li>
-        <li>이전 국가: 미국 등 Google 데이터센터 소재 국가</li>
-        <li>이전 항목: 4항의 사용 통계·오류 보고로 받는 정보</li>
-        <li>이전 시기·방법: 앱을 쓰는 동안 수시로, 암호화된 네트워크(HTTPS)로 전송</li>
-        <li>목적·보관 기간: 앱 이용 분석·오류 수정 / 사용 통계 최대 14개월, 오류 보고 90일</li>
-        <li>거부 방법: 설정 › 「사용 통계·오류 보고 보내기」 끄기 (끄더라도 앱의 모든 기능을 쓸 수 있습니다)</li>
-      </ul>
+      <h2 class="clause"><span class="num">08</span>개인정보 처리 위탁</h2>
+      <p>개발자는 앱 오류 분석과 사용 통계 처리를 아래와 같이 맡깁니다. 개발자는 이용자 정보를 판매하거나 제3자에게 제공하지 않습니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>수탁자</th><th>맡긴 일</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Google LLC (Firebase)</td>
+              <td>사용 통계 집계, 오류 보고 저장·분석</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section>
-      <h2 class="clause"><span class="num">09</span>만 14세 미만 아동</h2>
+      <h2 class="clause"><span class="num">09</span>개인정보 국외 이전</h2>
+      <p>아래 국외 이전은 개인정보 보호법 제28조의8 제1항 제3호 가목에 따라 이 처리방침에 공개하고 이전합니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>이전 항목</th><th>이전 국가</th><th>시기·방법</th><th>받는 자</th><th>목적·보유 기간</th><th>거부 방법·효과</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>5항 표의 사용 통계·오류 보고, 설치 식별자, 기기 정보</td>
+              <td>미국 등 Google이 시설을 운영하는 국가</td>
+              <td>앱 사용 중 수시로, 암호화 통신</td>
+              <td>Google LLC (연락처: Google 개인정보 문의 양식 <a href="https://support.google.com/policies/contact/general_privacy_form">support.google.com/policies/contact/general_privacy_form</a>)</td>
+              <td>5항의 목적·보관 기간</td>
+              <td>설정 › 사용 통계·오류 보고 보내기를 끄면 이전하지 않음. 꺼도 앱의 모든 기능을 그대로 쓸 수 있음</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>광고 ID 등 광고 관련 정보는 4항과 같이 Google이 직접 수집합니다. Drive 백업은 이용자 본인의 Google 계정에 저장되며 개발자에게 전달되지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2 class="clause"><span class="num">10</span>만 14세 미만 아동</h2>
       <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
     </section>
 
     <section>
-      <h2 class="clause"><span class="num">10</span>데이터 보관 및 삭제</h2>
-      <p>앱을 삭제하면 앱 내부 데이터가 함께 삭제됩니다. 기기의 백업 파일은 파일 앱에서, Drive 백업은 2항의 방법으로 이용자가 직접 삭제할 수 있습니다. 사용 통계와 오류 보고는 4항의 보관 기간이 지나면 자동 삭제되며, 그 전에 열람·삭제를 원하면 아래 메일로 요청할 수 있습니다(개인을 알아볼 수 없는 정보라, 앱의 설정 › 「사용 통계 ID 복사」로 복사한 ID를 알려 주셔야 찾을 수 있습니다).</p>
+      <h2 class="clause"><span class="num">11</span>보관 기간과 파기</h2>
+      <p>앱을 삭제하면 앱 내부 데이터가 함께 삭제됩니다. 기기의 백업 파일은 파일 앱에서, Drive 백업은 2항의 방법으로 이용자가 직접 삭제할 수 있습니다.</p>
+      <p>보유 기간이 지난 사용 통계·오류 보고는 Google의 자동 삭제 설정에 따라 지체 없이 파기됩니다. 개발자는 이 자료를 따로 내려받아 보관하지 않습니다. 삭제 요청을 받으면 Google Analytics 사용자 삭제 기능으로 지웁니다.</p>
+      <p>설정에 표시되는 사용 통계 ID를 알려 주시면 그 ID의 사용 통계를 지웁니다(12항). 오류 보고는 이용자별로 지울 수 없어 90일 뒤 자동 삭제됩니다. 앱을 지우면 설치 식별자가 바뀌어 이후 데이터와 연결되지 않습니다.</p>
     </section>
 
     <section>
-      <h2 class="clause"><span class="num">11</span>방침 변경</h2>
-      <p>방침이 변경되면 이 문서의 최종 수정일을 갱신하고, 중요한 변경은 앱 업데이트 노트로 안내합니다.</p>
+      <h2 class="clause"><span class="num">12</span>이용자의 권리와 행사 방법</h2>
+      <p>이용자는 언제든 개인정보 열람·정정·삭제·처리정지를 요구할 수 있습니다. 앱의 <strong>설정 › 사용 통계 ID 복사</strong>로 ID를 복사해 아래 메일로 보내 주세요. 사용 통계를 끈 적이 있거나 인터넷에 연결된 적이 없어 ID가 없으면, 메일로 요청 내용만 보내 주셔도 됩니다(이 경우 이용자의 자료를 찾지 못할 수 있으며, 그 사실을 알려 드립니다).</p>
+      <p>요청을 받은 날부터 10일 안에 처리하고 결과를 알려 드립니다(개인정보 보호법 시행령 제41조 제4항·제43조 제3항·제44조 제2항). 대리인도 위임장을 붙여 요구할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2 class="clause"><span class="num">13</span>안전성 확보 조치</h2>
+      <p>전송은 암호화 통신(HTTPS)으로 합니다. 기록 내용·금액·글은 보내지 않도록 코드에서 걸러 냅니다. Firebase 콘솔은 개발자 한 명만 2단계 인증으로 접속합니다.</p>
+    </section>
+
+    <section>
+      <h2 class="clause"><span class="num">14</span>자동 수집 장치의 설치·운영과 거부</h2>
+      <p>앱은 설치마다 식별자(앱 인스턴스 ID, Firebase 설치 ID, 오류 보고용 설치 ID)를 만들어 사용 통계·오류 보고에 씁니다. 거부: 설정에서 끄기, 또는 앱 삭제(식별자 삭제). 광고 ID는 4항과 같이 기기 설정에서 초기화·삭제할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2 class="clause"><span class="num">15</span>개인정보 보호책임자</h2>
+      <p>개인정보 보호책임자: Seolasoft(개발자) 대표 / 연락처: 아래 메일 / 개인정보 관련 문의와 고충 처리도 같은 곳에서 받습니다.</p>
+    </section>
+
+    <section>
+      <h2 class="clause"><span class="num">16</span>권익침해 구제 방법</h2>
+      <p>개인정보 침해에 대한 상담·신고는 아래 기관에 할 수 있습니다.</p>
+      <ul>
+        <li>개인정보분쟁조정위원회: 1833-6972, <a href="https://www.kopico.go.kr">www.kopico.go.kr</a></li>
+        <li>개인정보침해신고센터(한국인터넷진흥원): 118, <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a></li>
+        <li>공소청: 1301, <a href="https://www.spo.go.kr">www.spo.go.kr</a></li>
+        <li>경찰청(사이버범죄 신고시스템): 182, <a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="clause"><span class="num">17</span>방침 변경</h2>
+      <p>이 방침은 2026년 12월 6일부터 시행합니다. 방침이 변경되면 이 문서의 최종 수정일을 갱신하고, 중요한 변경은 앱 업데이트 노트로 안내합니다. 이전 방침은 <a href="https://github.com/blood8879/gongsu-privacy/commits/main/index.html">이 문서의 변경 기록</a>에서 볼 수 있습니다.</p>
     </section>
   </main>
 
   <footer>
-    <div>개인정보 관련 문의</div>
+    <div>개인정보 보호책임자: Seolasoft(개발자) 대표 · 개인정보 관련 문의·고충 처리</div>
     <div class="contact-mail">blood8879@gmail.com</div>
   </footer>
 </div>
